@@ -49,4 +49,8 @@ Tests replace `xdg_data_home`, `DOCS_URLS` and `SKILLS`, and use a local HTTP se
 
 ## Releases
 
-A merged PR to `dev` publishes an alpha (`release_workflow.yml`). A push to `master` publishes the stable release (`publish_stable.yml`). Use conventional commit titles; `conventional-label.yaml` labels each PR from its title.
+A merged PR to `dev` publishes an alpha (`release_workflow.yml`). A PR that changes only documentation publishes none.
+
+For that rule, documentation is the pages and images in `docs/`. The Markdown files at the root are also documentation, but the changelog, licence and notice files are not. The script `docs/check_examples.py` is not documentation, so a change to it publishes an alpha. The rule is in `scripts/docs_only.py` of `OpenVoiceOS/gh-automations`.
+
+A push to `master` publishes the stable release (`publish_stable.yml`). Use conventional commit titles. The workflow `conventional-label.yaml` labels each PR from its title.

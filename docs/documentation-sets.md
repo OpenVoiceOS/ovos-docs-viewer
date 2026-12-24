@@ -39,7 +39,7 @@ The `skills` set holds one file for each of 49 skill repositories. Each file is 
 The list of repositories is fixed in the source code. It does not come from the skills that you have installed. This command prints the list from a clone of the repository:
 
 ```bash
-sed -n '/^SKILLS = \[/,/\]$/p' ovos_docs_viewer/ovos_docs.py
+sed -n "/^SKILLS = \\['/,/\\]\$/p" ovos_docs_viewer/ovos_docs.py
 ```
 
 The list includes skills that are deprecated. For example, `ovos-skill-youtube` has a deprecation notice in its README, and a media provider plugin replaces it.
