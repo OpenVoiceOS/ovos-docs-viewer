@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.4a2](https://github.com/OpenVoiceOS/ovos-docs-viewer/tree/0.1.4a2) (2026-12-25)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-docs-viewer/compare/0.1.4a1...0.1.4a2)
+
+**Merged pull requests:**
+
+- docs: rewrite the README and add a docs folder [\#34](https://github.com/OpenVoiceOS/ovos-docs-viewer/pull/34) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.1.4a1](https://github.com/OpenVoiceOS/ovos-docs-viewer/tree/0.1.4a1) (2026-11-27)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-docs-viewer/compare/0.1.3a1...0.1.4a1)
